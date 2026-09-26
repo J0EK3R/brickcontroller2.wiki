@@ -1,0 +1,1 @@
+Use [sideloadly](https://sideloadly.io/) for **Windows** or **macOS** to _sign_ and _provision_ my unsigned IPA to your **iOS device**.
