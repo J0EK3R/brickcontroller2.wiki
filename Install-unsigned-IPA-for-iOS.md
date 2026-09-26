@@ -1,1 +1,1 @@
-Use [sideloadly](https://sideloadly.io/) for **Windows** or **macOS** with **your Apple account** to _sign_ and _sideload_ my unsigned IPA to your **iOS device**.
+Use [sideloadly](https://sideloadly.io/) for **Windows** or **macOS** with **your Apple account** to _sign_ and _sideload_ my unsigned IPA on your **iOS device**.
