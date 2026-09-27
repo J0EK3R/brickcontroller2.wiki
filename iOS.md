@@ -1,4 +1,4 @@
-# sideload
+# Install unsigned IPA for iOS - sideload
 Use a tool to sideload the unsigned IPA onto your **iOS device**.
 
 ## sideloadly
