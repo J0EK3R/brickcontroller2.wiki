@@ -14,3 +14,7 @@
 
 <img width="794" height="609" alt="grafik" src="https://github.com/user-attachments/assets/aea9403d-fcdf-42f1-a8f3-ae489401004c" />
 
+# Run on Windows
+
+## PlaystationController - DS4Windows
+Use [DS4Windows](https://ds4-windows.com/) to be able to connect **Playstation Controller**.
